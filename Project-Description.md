@@ -34,11 +34,12 @@ web에 대해서는 많이 모른다. 한 2년전에 이틀간 [jpa로 게임 ap
 `backend`에서는 spring boot, spring security를 사용하였다.  
 `배포`에는 Elastic Beanstalk를 사용하였다.  
 
-사실 배포만 2일이 걸렸는데, 이 책을 읽기 이전에 Spring과 React에 대해서 따로 공부하고 있던 내용들이 있어서인지 개발하는데는 큰 문제가 없었다.  
-Elastic Beanstalk가 다양한 설정들을 대신 해주었는데 배포하고 그대로 했는데 왜 안되지???? 를 100번도 넘게 했던 것 같다.
+사실 배포만 2일이 걸렸는데, 이 책을 읽기 이전에 Spring과 React에 대해서 따로 공부하고 있던 내용들이 있어서인지 개발하는데는 큰 문제가 없었다.
+Elastic Beanstalk가 다양한 설정들을 대신 해주었는데 배포하고 그대로 했는데 왜 안되지???? 를 100번도 넘게 했던 것 같다. 
+책 저자는 깃허브에 discussion을 열어두어 커뮤니티를 만들어 두었는데, 이곳에서 다른 사람들의 에러와 해결과정등을 보며 많은 도움을 받았다. 나 또한 해당 discussion에 [문의](https://github.com/fsoftwareengineer/todo-application/discussions/70)를 올려보기도 했다.
 
 또 책 내용을 구현함에 있어서 단순히 로컬에서 막 관리하는 것이 아닌 깃허브를 통해 버전관리를 하고자 했다.  
-branch를 {FE||BE}/Feature{number}-기능이름 형태로 관리하였다.  
+branch를 `{FE||BE}/Feature{number}-기능이름` 형태로 관리하였다.  
 **아쉬웠던 점**은, front 레포지토리와 backend 레포지토리를 따로 관리하는 것이 더 좋았을 것 같다는 점이다.  
 
 #### 앞으로!
