@@ -37,10 +37,6 @@ nodejs나 다른 프레임워크도 있지만 java에 더 익숙하기도 하고
 약 4일간의 개발이 있었고, 내가 만든 웹애플리케이션은 웹개발자에게 있어 튜토리얼과도 같은 Todo앱 만들기 이다.  
 간단하게 fe기능과 be기능, 그리고 그 두개를 통합하는 작업과 배포하는 작업을 진행해 보았다.  
 
-`frontend`에서는 React를 사용했고,  
-`backend`에서는 spring boot, spring security를 사용하였다.  
-`배포`에는 AWS Elastic Beanstalk를 사용하였다.  
-
 사실 배포만 2일이 걸렸는데, 이 책을 읽기 이전에 Spring과 React에 대해서 따로 공부하고 있던 내용들이 있어서인지 개발하는데는 큰 문제가 없었다.
 Elastic Beanstalk가 다양한 설정들을 대신 해주었는데 배포하고 그대로 했는데 왜 안되지???? 를 100번도 넘게 했던 것 같다. 
 책 저자는 깃허브에 discussion을 열어두어 커뮤니티를 만들어 두었는데, 이곳에서 다른 사람들의 에러와 해결과정등을 보며 많은 도움을 받았다. 나 또한 해당 discussion에 [문의](https://github.com/fsoftwareengineer/todo-application/discussions/70)를 올려보기도 했다.
