@@ -1,1 +1,3 @@
-Welcome to the web101 wiki!
+2022.01.21. Initial commit
+
+2022.01.25. Reading complete
