@@ -38,7 +38,7 @@ web에 대해서는 많이 모른다. 한 2년전에 이틀간 [jpa로 게임 ap
 
 `frontend`에서는 React를 사용했고,  
 `backend`에서는 spring boot, spring security를 사용하였다.  
-`배포`에는 Elastic Beanstalk를 사용하였다.  
+`배포`에는 AWS Elastic Beanstalk를 사용하였다.  
 
 사실 배포만 2일이 걸렸는데, 이 책을 읽기 이전에 Spring과 React에 대해서 따로 공부하고 있던 내용들이 있어서인지 개발하는데는 큰 문제가 없었다.
 Elastic Beanstalk가 다양한 설정들을 대신 해주었는데 배포하고 그대로 했는데 왜 안되지???? 를 100번도 넘게 했던 것 같다. 
